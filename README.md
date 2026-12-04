@@ -19,6 +19,14 @@ Computer Science engineering student (B.Tech, Pimpri Chinchwad University, CGPA 
 - **Winner of 3 hackathons**
 - Hands-on across web, API, network and IoT security, grounded in OWASP Top 10 and the secure SDLC
 
+## Featured projects
+
+| Project | What it demonstrates |
+|---|---|
+| [SENTINEL](https://github.com/sharma19d/SENTINAL) | Built a local IoT monitoring system with a FastAPI backend, a live React dashboard, and a documented evaluation. |
+| [Destroyer](https://github.com/sharma19d/DESTROYER3) | Built an asynchronous data-erasure tool with a CLI, REST API, and verifiable PDF reports. |
+| [DDoS Classification](https://github.com/sharma19d/DDos_Classification_2024) | Evaluated and compared models for detecting low- and high-rate DDoS traffic. |
+
 ## Vulnerability Research
 
 | CVE | Target | Class | Impact |
@@ -34,9 +42,9 @@ Both were reported through coordinated disclosure with the vendor.
 Instead of classifying each flow in isolation, it learns the network's state-transition dynamics and rolls them forward to forecast attacker progression before the kill chain completes. Transformer/LSTM world model trained on 4M flows from CIC-IDS-2018 with temporal hold-out validation; **24.7% lower next-state error than a persistence baseline** and **AUC 0.876** on infiltration detection. Includes integrated-gradients explainability, PCAP ingest, an out-of-distribution guard and a Streamlit demo.
 `Python` `PyTorch` `Transformers` `LSTM` `Streamlit` `Scapy`
 
-**SENTINEL** &mdash; Multi-agent AI IoT security appliance (Jan 2026 &ndash; present)
+**[SENTINEL](https://github.com/sharma19d/SENTINAL)** &mdash; Multi-agent AI IoT security appliance (Jan 2026 &ndash; present)
 A 7-layer, multi-agent security appliance for smart-home networks that runs fully on a Raspberry Pi 5 with no cloud dependency. Packet inspection, device fingerprinting and LSTM behavioural analysis detect recon, brute-force, botnet and infiltration activity; a local LLM (Gemma) classifies threats against MITRE ATT&CK, Cowrie/OpenCanary honeypots deceive attackers, and eBPF/nftables quarantine compromised devices automatically.
-`Python` `LangGraph` `Gemma` `FastAPI` `Next.js` `eBPF/XDP` `Docker` `Redis`
+`Python` `LangGraph` `Gemma` `FastAPI` `React` `Vite` `nftables` `Docker` `Redis`
 
 **[Destroyer](https://github.com/sharma19d/DESTROYER3)** &mdash; Secure data wiping for IT asset recycling (Aug 2025 &ndash; Jan 2026)
 Cross-platform data-destruction tool with a REST API, interactive CLI and asynchronous wipe engine supporting multiple erasure standards on Windows and Linux. Generates auditable PDF certificates with QR codes and embedded SHA-256 log hashes for tamper-proof verification.
@@ -52,7 +60,7 @@ Built a 100kV Marx generator with a helical coil for EMP induction testing on Io
 
 ## Experience
 
-**Full Stack Developer Intern** &mdash; Fiinny (Remote) &middot; May 2026 &ndash; Jul 2026
+**Full Stack Developer Intern** &mdash; Fiinny (Remote) &middot; May 2026 &ndash; present
 Built REST APIs, backend services and frontend features for a production platform with OWASP Top 10 mitigations; hardened deployments, fixed cross-stack issues, and shipped Flutter apps with encrypted storage alongside the founding team.
 
 **Penetration Testing Intern** &mdash; Shadowfox Security (Remote) &middot; Mar &ndash; Apr 2024
