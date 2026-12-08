@@ -1,40 +1,32 @@
-<h1 align="center">Vinay Sharma</h1>
-<p align="center"><b>Security Researcher | Engineer</b><br/>Application Security &middot; Vulnerability Research &middot; AI-Driven Defence</p>
+# Vinay Sharma
 
-<p align="center">
-  <a href="https://sharmavinay.me"><img src="https://img.shields.io/badge/Portfolio-sharmavinay.me-111111?style=flat-square" alt="Portfolio"/></a>
-  <a href="https://linkedin.com/in/vinay19d/"><img src="https://img.shields.io/badge/LinkedIn-vinay19d-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
-  <a href="https://medium.com/@Charon19d"><img src="https://img.shields.io/badge/Medium-Charon19d-000000?style=flat-square&logo=medium&logoColor=white" alt="Medium"/></a>
-  <a href="https://tryhackme.com/p/CHARON19D"><img src="https://img.shields.io/badge/TryHackMe-CHARON19D-212C42?style=flat-square&logo=tryhackme&logoColor=white" alt="TryHackMe"/></a>
-  <a href="mailto:vinayyssharma17@gmail.com"><img src="https://img.shields.io/badge/Email-vinayyssharma17%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white" alt="Email"/></a>
-</p>
+**I find security flaws and build software that prevents them.**
 
----
+Final-year Computer Science student at Pimpri Chinchwad University. I work on web and API security, and I build production web and mobile software at Fiinny.
 
-Computer Science engineering student (B.Tech, Pimpri Chinchwad University, CGPA 9.0+) and security researcher. I find vulnerabilities in real production systems, disclose them responsibly, and build AI-powered tools that detect attacks before they finish.
+[Portfolio](https://sharmavinay.me) · [LinkedIn](https://linkedin.com/in/vinay19d/) · [Writing](https://medium.com/@Charon19d) · [Email](mailto:vinayyssharma17@gmail.com)
 
-- **2 assigned CVEs** affecting **150+ colleges and universities**
-- **Hall of Fame / acknowledgements** from NASA, WHO, Harvard University, NFL, Mercedes-Benz, LG, Adidas, University of Leiden and Eduplus
-- **Top 5% CTF player on TryHackMe** and **top 1% on Hackviser**
-- **Winner of 3 hackathons**
-- Hands-on across web, API, network and IoT security, grounded in OWASP Top 10 and the secure SDLC
+## Security disclosure ledger
+
+Public records of vulnerabilities I reported and changes maintainers made.
+
+| Record | What changed |
+| :-- | :-- |
+| **01 · EduplusCampus** · [CVE-2025-61148](https://nvd.nist.gov/vuln/detail/CVE-2025-61148) | Documented an access-control flaw involving student payment records. The finding is recorded in the public CVE database. |
+| **02 · Icinga 2** · [GHSA-9w4q-6jhp-jx83](https://github.com/Icinga/icinga2/security/advisories/GHSA-9w4q-6jhp-jx83) | Independently reported that the API disclosed information about objects a user wasn’t allowed to view. The published advisory credits me as a reporter. |
+| **03 · Kimai** · [Release 2.70.0](https://github.com/kimai/kimai/releases/tag/2.70.0) | Maintainers credited me for two fixes: protecting internal account preferences and enforcing required password changes for remembered sessions. |
+
+Also credited: [OpenMAIC security advisory](https://github.com/THU-MAIC/OpenMAIC/security/advisories/GHSA-6c52-8h4v-5xvg) · [InvoicePlane security fixes](https://github.com/InvoicePlane/InvoicePlane/blob/develop/.github/CHANGELOG.md)
 
 ## Featured projects
 
-| Project | What it demonstrates |
-|---|---|
-| [SENTINEL](https://github.com/sharma19d/SENTINAL) | Built a local IoT monitoring system with a FastAPI backend, a live React dashboard, and a documented evaluation. |
-| [Destroyer](https://github.com/sharma19d/DESTROYER3) | Built an asynchronous data-erasure tool with a CLI, REST API, and verifiable PDF reports. |
-| [DDoS Classification](https://github.com/sharma19d/DDos_Classification_2024) | Evaluated and compared models for detecting low- and high-rate DDoS traffic. |
+| Project | What I built |
+| :-- | :-- |
+| **[SENTINEL](https://github.com/sharma19d/SENTINAL)** | Local IoT monitoring with device discovery, anomaly detection, and a live dashboard. [See the evaluation](https://github.com/sharma19d/SENTINAL#research--evaluation). |
+| **[Destroyer](https://github.com/sharma19d/DESTROYER3)** | Cross-platform secure erasure with an asynchronous engine, CLI, REST API, and verifiable PDF reports. |
+| **[DDoS Classification](https://github.com/sharma19d/DDos_Classification_2024)** | Compared models for detecting low- and high-rate DDoS traffic. |
 
-## Vulnerability Research
-
-| CVE | Target | Class | Impact |
-|---|---|---|---|
-| [**CVE-2025-61148**](https://github.com/sharma19d/CVE-2025-61148) | EduplusCampus Student Payment API (`/student/get-receipt`) | IDOR | Any student could pull any other student's payment receipts by changing `rec_no`. Critical; 150+ institutions affected. |
-| [**CVE-2026-35678**](https://github.com/sharma19d/CVE-2026-35678) | Eduplus Student ERP learner portal (exam form endpoint) | Universal IDOR | Any authenticated student could retrieve other students' personal and financial data by manipulating form identifiers. |
-
-Both were reported through coordinated disclosure with the vendor.
+Selected recognition: NASA, WHO, Harvard University, NFL, Mercedes-Benz, LG, Adidas, University of Leiden, and Eduplus.
 
 ## Projects
 
@@ -54,9 +46,8 @@ Cross-platform data-destruction tool with a REST API, interactive CLI and asynch
 Hybrid framework (Logistic Regression, Random Forest, Neural Networks, Genetic Algorithms) detecting low- and high-rate DDoS attacks in Software-Defined Networks. **99.35% real-time accuracy** on the LR-HR DDoS 2024 dataset, validated with precision, recall, F1 and ROC-AUC.
 `Deep Learning` `Explainable AI` `SDN`
 
-**Hybrid EMP-Cyber Warfare** &mdash; Hardware + RF attack research (Apr &ndash; May 2024)
-Built a 100kV Marx generator with a helical coil for EMP induction testing on IoT devices, combined with a cyber layer of deauth attacks, rogue access points and WPA2 cracking.
-`Hardware Design` `RF Attacks` `Hashcat`
+**Hardware Resilience Study** (Apr to May 2024)
+Explored how IoT devices respond to electrical and radio-frequency interference in a lab setting.
 
 ## Experience
 
