@@ -13,10 +13,15 @@ Public records of vulnerabilities I reported and changes maintainers made.
 | Record | What changed |
 | :-- | :-- |
 | **01 · EduplusCampus** · [CVE-2025-61148](https://nvd.nist.gov/vuln/detail/CVE-2025-61148) | Documented an access-control flaw involving student payment records. The finding is recorded in the public CVE database. |
-| **02 · Icinga 2** · [GHSA-9w4q-6jhp-jx83](https://github.com/Icinga/icinga2/security/advisories/GHSA-9w4q-6jhp-jx83) | Independently reported that the API disclosed information about objects a user wasn’t allowed to view. The published advisory credits me as a reporter. |
-| **03 · Kimai** · [Release 2.70.0](https://github.com/kimai/kimai/releases/tag/2.70.0) | Maintainers credited me for two fixes: protecting internal account preferences and enforcing required password changes for remembered sessions. |
+| **02 · Postiz** · [CVE-2026-141297](https://www.cve.org/CVERecord?id=CVE-2026-141297) | Credited as reporter for an AI image usage-limit flaw, fixed in Postiz v2.26.1. |
+| **03 · Postiz** · [PSA-2026-2YC50K](https://gadvisory.org/advisories/PSA-2026-2YC50K) | Credited as one of the reporters for a notification security flaw, fixed in Postiz v2.25.2. |
+| **04 · Icinga 2** · [GHSA-9w4q-6jhp-jx83](https://github.com/Icinga/icinga2/security/advisories/GHSA-9w4q-6jhp-jx83) | Independently reported that the API disclosed information about objects a user wasn’t allowed to view. The published advisory credits me as a reporter. |
+| **05 · Kimai** · [Release 2.70.0](https://github.com/kimai/kimai/releases/tag/2.70.0) | Maintainers credited me for two fixes: protecting internal account preferences and enforcing required password changes for remembered sessions. |
+| **06 · Stalwart** · [Release v1.2.4](https://github.com/stalwartlabs/stalwart/releases/tag/v1.2.4) | Credited for reporting a security issue in the live mail delivery test, fixed in v1.2.4. |
 
 Also credited: [OpenMAIC security advisory](https://github.com/THU-MAIC/OpenMAIC/security/advisories/GHSA-6c52-8h4v-5xvg) · [InvoicePlane security fixes](https://github.com/InvoicePlane/InvoicePlane/blob/develop/.github/CHANGELOG.md)
+
+**Public recognition:** [Arçelik Global 2026 Vulnerability Disclosure Hall of Fame](https://www.arcelikglobal.com/en/vulnerability-disclosure-hall-of-fame/2026-vulnerability-disclosure-hall-of-fame/) · [Utrecht University Responsible Disclosure Hall of Fame](https://www.uu.nl/organisatie/it/hall-of-fame-verantwoorde-openbaarmaking)
 
 ## Featured projects
 
